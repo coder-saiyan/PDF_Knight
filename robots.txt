@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /vendor/
+Disallow: /seo/
+
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml

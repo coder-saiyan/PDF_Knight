@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{CANON}}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PDF_Knight"><meta property="og:title" content="{{TITLE}}"><meta property="og:description" content="{{DESC}}"><meta property="og:url" content="{{CANON}}"><meta property="og:image" content="{{SITE}}/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{TITLE}}"><meta name="twitter:description" content="{{DESC}}"><meta name="twitter:image" content="{{SITE}}/assets/og.png">
+<meta name="theme-color" content="#b3121b">
+<link rel="manifest" href="{{ROOT}}manifest.webmanifest"><link rel="icon" href="{{ROOT}}assets/logo/favicon.png"><link rel="icon" href="{{ROOT}}assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{{ROOT}}assets/logo/favicon.png">
+<script>window.__BASE='{{ROOT}}';window.__TOOL='{{TOOLID}}';</script>
+<link rel="stylesheet" href="{{ROOT}}css/main.css"><link rel="stylesheet" href="{{ROOT}}css/polish.css"><link rel="stylesheet" href="{{ROOT}}css/classic.css"><link rel="stylesheet" href="{{ROOT}}css/seo.css">
+{{JSONLD}}
+</head>
+<body>
+<canvas id="dots"></canvas><div class="glow a"></div><div class="glow b"></div><div id="vig"></div>
+<div id="app">
+ <nav id="nav" class="card">
+  <a class="logo" href="{{HOME}}"><img id="logoImg" alt="" src="{{ROOT}}assets/logo/logo.png" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='{{ROOT}}assets/logo/logo.svg'}else{this.replaceWith(Object.assign(document.createElement('i'),{className:'mark',textContent:'\u265E'}))}"><span>PDF_Knight</span></a>
+  <input id="q" type="search" placeholder="Search tools  (Ctrl+K)" aria-label="Search tools" autocomplete="off">
+  <a class="btn" id="wfNav" href="{{ROOT}}pdf-workflow-builder/" style="height:38px;border-radius:999px">Workflow</a>
+  <button id="langBtn" title="Language" aria-label="Language">&#2361;&#2367;</button>
+  <button id="themeBtn" title="Toggle theme" aria-label="Toggle theme">&#9788;</button>
+ </nav>
+ {{CRUMB}}
+ <main id="view">{{MAIN}}</main>
+ {{SEO}}
+ {{FOOTER}}
+</div>
+<div id="layer"></div>
+<script data-cfasync="false" defer src="{{ROOT}}vendor/pdf.min.js"></script><script data-cfasync="false" defer src="{{ROOT}}vendor/pdf.worker.js"></script><script data-cfasync="false" defer src="{{ROOT}}vendor/pdf-lib.min.js"></script><script data-cfasync="false" defer src="{{ROOT}}vendor/jszip.min.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/core.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/slugs.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/dots.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/pdfutil.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/flow.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/registry.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/base.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/organize.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/optimize.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/convert.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/convert2.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/edit.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/security.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/ocr.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/advanced.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/tools/editor.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/home.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/toolpage.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/workflow.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/i18n.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/app.js"></script>
+<script data-cfasync="false" defer src="{{ROOT}}js/consent.js"></script>
+</body>
+</html>

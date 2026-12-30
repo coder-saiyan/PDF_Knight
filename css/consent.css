@@ -1,0 +1,15 @@
+/* footer + consent */
+#foot{margin:36px auto 110px;max-width:1100px;padding:20px 16px 0;border-top:3px double #141414;text-align:center;font-family:var(--serif)}
+#foot .fl{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;align-items:center}
+#foot a,#foot button{color:#141414;text-decoration:none;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;background:none;border:0;border-bottom:1px solid transparent;border-radius:0;padding:4px 0;height:auto;cursor:pointer;box-shadow:none}
+#foot a:hover,#foot button:hover{color:var(--ac);border-bottom-color:var(--ac);background:none;transform:none;box-shadow:none}
+#foot .fc{margin-top:14px;color:var(--mu);font-size:.8rem}
+#ckb{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9999;width:min(760px,calc(100vw - 24px));display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #141414;border-top:4px solid var(--ac,#b3121b);border-radius:3px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:15px/1.45 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;color:#141414;animation:ckin .5s cubic-bezier(.2,.8,.2,1) both}
+#ckb.out{opacity:0;transform:translateX(-50%) translateY(20px);transition:.35s}
+@keyframes ckin{from{opacity:0;transform:translateX(-50%) translateY(24px)}to{opacity:1;transform:translateX(-50%)}}
+#ckb p{margin:4px 0 0;color:#4a443e;font-size:.9rem}#ckb a{color:#b3121b}
+#ckb .cka{display:flex;gap:12px;align-items:center;flex:none}
+#ckb .ckl{font-size:.85rem;white-space:nowrap}
+#ckb button{font:inherit;background:#141414;color:#fff;border:1px solid #141414;border-radius:2px;padding:10px 22px;cursor:pointer;box-shadow:3px 3px 0 #b3121b}
+#ckb button:hover{background:#b3121b;border-color:#b3121b;box-shadow:3px 3px 0 #141414}
+@media(max-width:620px){#ckb{flex-direction:column;align-items:stretch}#ckb .cka{justify-content:space-between}}

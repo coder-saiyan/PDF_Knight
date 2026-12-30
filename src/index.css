@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #101010;
+  --color-charcoal: #202020;
+  --color-crimson: #E50925;
+  --color-crimson-dark: #C90020;
+  --color-muted: #777777;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #F5F5F5;
+  --color-hairline: #E5E5E5;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --pk-bg: #FFFFFF;
+  --pk-ink: #101010;
+  --pk-charcoal: #202020;
+  --pk-red: #E50925;
+  --pk-red-dark: #C90020;
+  --pk-red-soft: rgba(229, 9, 37, 0.08);
+  --pk-muted: #777777;
+  --pk-soft: #F5F5F5;
+  --pk-border: #E5E5E5;
+  --pk-border-strong: #D0D0D0;
+  --pk-shadow-sm: 0 2px 6px rgba(16, 16, 16, 0.04), 0 1px 2px rgba(16, 16, 16, 0.03);
+  --pk-shadow-md: 0 8px 24px rgba(16, 16, 16, 0.07), 0 2px 6px rgba(16, 16, 16, 0.04);
+  --pk-shadow-lg: 0 18px 48px rgba(16, 16, 16, 0.11), 0 4px 12px rgba(16, 16, 16, 0.05);
+  --pk-shadow-sheet: 0 16px 40px rgba(16, 16, 16, 0.13), 0 3px 10px rgba(16, 16, 16, 0.06), 0 0 0 1px rgba(16, 16, 16, 0.06);
+  --pk-radius-sm: 10px;
+  --pk-radius-md: 12px;
+  --pk-radius-lg: 16px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* SIGNATURE PERMANENT FIXED DOT-MATRIX BACKGROUND */
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  font-family: var(--font-sans);
+  color: var(--pk-ink);
+  background-color: #FFFFFF;
+  background-image: radial-gradient(#D8D8D8 0.85px, transparent 0.85px);
+  background-size: 18px 18px;
+  background-attachment: fixed;
+  background-position: 0 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  background: transparent;
+}
+
+/* Floating surface primitives */
+.pk-surface {
+  background: #FFFFFF;
+  border: 1px solid var(--pk-border);
+  border-radius: var(--pk-radius-lg);
+  box-shadow: var(--pk-shadow-md);
+}
+
+.pk-surface-sm {
+  background: #FFFFFF;
+  border: 1px solid var(--pk-border);
+  border-radius: var(--pk-radius-md);
+  box-shadow: var(--pk-shadow-sm);
+}
+
+.pk-surface-dark {
+  background: var(--pk-ink);
+  color: #FFFFFF;
+  border: 1px solid #2A2A2A;
+  border-radius: var(--pk-radius-lg);
+  box-shadow: var(--pk-shadow-lg);
+}
+
+.pk-sheet {
+  background: #FFFFFF;
+  box-shadow: var(--pk-shadow-sheet);
+  border-radius: 3px;
+}
+
+/* Subtle interactive lifts */
+.pk-hover-lift {
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.16s ease,
+              background-color 0.16s ease;
+}
+
+.pk-hover-lift:hover:not(:disabled) {
+  transform: translateY(-1.5px);
+  box-shadow: var(--pk-shadow-lg);
+  border-color: #CCCCCC;
+}
+
+.pk-btn-primary {
+  background: var(--pk-red);
+  color: #FFFFFF;
+  border: 1px solid var(--pk-red);
+  border-radius: var(--pk-radius-sm);
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(229, 9, 37, 0.22);
+  transition: transform 0.14s ease, background-color 0.14s ease, box-shadow 0.14s ease;
+  cursor: pointer;
+}
+
+.pk-btn-primary:hover:not(:disabled) {
+  background: var(--pk-red-dark);
+  border-color: var(--pk-red-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(229, 9, 37, 0.32);
+}
+
+.pk-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pk-btn-dark {
+  background: var(--pk-ink);
+  color: #FFFFFF;
+  border: 1px solid var(--pk-ink);
+  border-radius: var(--pk-radius-sm);
+  font-weight: 500;
+  transition: transform 0.14s ease, background-color 0.14s ease, box-shadow 0.14s ease;
+  cursor: pointer;
+}
+
+.pk-btn-dark:hover:not(:disabled) {
+  background: var(--pk-charcoal);
+  transform: translateY(-1px);
+  box-shadow: var(--pk-shadow-md);
+}
+
+.pk-btn-ghost {
+  background: #FFFFFF;
+  color: var(--pk-ink);
+  border: 1px solid var(--pk-border);
+  border-radius: var(--pk-radius-sm);
+  font-weight: 500;
+  transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+  cursor: pointer;
+}
+
+.pk-btn-ghost:hover:not(:disabled) {
+  border-color: #BDBDBD;
+  background: #FAFAFA;
+  transform: translateY(-1px);
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 16, 16, 0.18);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 16, 16, 0.32);
+}
+
+/* Signature scanning line animation */
+@keyframes pk-scan {
+  0% { transform: translateY(0%); opacity: 0; }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+.pk-scan-line {
+  animation: pk-scan 2.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@keyframes pk-float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pk-float-alt {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(8px); }
+}
+
+.pk-float-1 { animation: pk-float-slow 6s ease-in-out infinite; }
+.pk-float-2 { animation: pk-float-alt 7.5s ease-in-out infinite; }
+.pk-float-3 { animation: pk-float-slow 8.5s ease-in-out infinite 1s; }
+
+/* Signature fonts for typed signatures */
+.font-sig-script { font-family: "Dancing Script", cursive; }
+.font-sig-serif { font-family: "Playfair Display", Georgia, serif; }
+.font-sig-mono { font-family: "JetBrains Mono", monospace; }
+
+/* Print support */
+@media print {
+  .no-print { display: none !important; }
+  body { background: #FFFFFF !important; }
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--pk-red);
+  outline-offset: 2px;
+}

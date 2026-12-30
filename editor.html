@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PDF Editor - Edit, Annotate and Sign PDFs | PDF_Knight</title>
+<meta name="theme-color" content="#b3121b">
+<link rel="icon" href="assets/logo/favicon.png"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/editor.css"><link rel="stylesheet" href="css/consent.css">
+<!--seo:start--><link rel="canonical" href="https://YOUR-DOMAIN.com/edit-pdf/"><meta name="description" content="Full PDF editor that runs in your browser: add text, draw, highlight, sign, organize pages. Your files stay on your device."><!--seo:end--></head>
+<body>
+<header id="top">
+ <a class="brand" href="index.html" title="Back to PDF_Knight"><img id="logoImg" alt="" src="assets/logo/logo.png" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='assets/logo/logo.svg'}else{this.replaceWith(Object.assign(document.createElement('i'),{className:'mark',textContent:'\u265E'}))}"><span>PDF_KNIGHT</span></a>
+ <input id="fname" type="text" value="" placeholder="Untitled" spellcheck="false" aria-label="File name">
+ <div class="grp" id="fileGrp">
+  <label class="btn" for="fOpen" title="Open a PDF (Ctrl+O)"><span data-ic="open"></span><b>Open</b><input id="fOpen" class="vh" type="file" accept=".pdf,application/pdf"></label>
+  <label class="btn" for="fAdd" title="Add pages from another PDF"><span data-ic="merge"></span><b>Add PDF</b><input id="fAdd" class="vh" type="file" accept=".pdf,application/pdf" multiple></label>
+ </div>
+ <div class="grp"><button id="undoBtn" title="Undo (Ctrl+Z)" data-ic="undo" disabled></button><button id="redoBtn" title="Redo (Ctrl+Y)" data-ic="redo" disabled></button></div>
+ <div class="grp" id="zoomGrp"><button id="zOut" title="Zoom out (-)" data-ic="minus"></button><button id="zLbl" title="Click to fit width">100%</button><button id="zIn" title="Zoom in (+)" data-ic="plus"></button><button id="zFit" title="Fit page" data-ic="fit"></button></div>
+ <div class="grp"><button id="findBtn" title="Find text (Ctrl+F)" data-ic="find"></button><button id="sideBtn" title="Pages panel" data-ic="pages"></button></div>
+ <button id="expBtn" class="pri" disabled><span data-ic="down"></span><b>Download</b></button>
+</header>
+<div id="main">
+ <nav id="tools" aria-label="Tools"></nav>
+ <aside id="side">
+  <div id="sideHead"><b id="sideCnt">Pages</b><span class="sp"></span>
+   <button data-ic="rotl" id="sRotL" title="Rotate selected left"></button><button data-ic="rot" id="sRotR" title="Rotate selected right"></button><button data-ic="del" id="sDel" title="Delete selected pages"></button><button data-ic="extract" id="sExt" title="Download selected pages only"></button><button id="sAll" title="Select all / none" data-ic="check"></button></div>
+  <div id="thumbs"></div>
+ </aside>
+ <section id="area">
+  <div id="ctx"></div>
+  <div id="findBar" hidden><input id="findIn" type="search" placeholder="Find in document" autocomplete="off"><span id="findCnt"></span><button id="findPrev" data-ic="up"></button><button id="findNext" data-ic="down2"></button><button id="findX" data-ic="x"></button></div>
+  <div id="scroller"><div id="pages"></div></div>
+  <div id="pill"><button id="pPrev" data-ic="left"></button><input id="pNum" type="number" min="1" value="1"><span id="pTot">of 0</span><button id="pNext" data-ic="right"></button></div>
+  <div id="empty">
+   <div class="card">
+    <div class="knight">&#9822;</div>
+    <h1>PDF Editor</h1>
+    <p>Edit, annotate, sign and reorganize a PDF right in your browser. Your file never leaves this device.</p>
+    <label class="btn pri big" for="fOpen2"><span data-ic="open"></span><b>Choose a PDF</b><input id="fOpen2" class="vh" type="file" accept=".pdf,application/pdf"></label>
+    <p class="or">or drop a PDF anywhere on this page</p>
+    <button id="blankBtn">Start with a blank page</button>
+    <ul class="feat"><li>Add text, draw, highlight, shapes</li><li>Sign, stamps, images</li><li>Reorder, rotate, delete, crop pages</li><li>Find text &middot; works with large files</li></ul>
+   </div>
+  </div>
+ </section>
+</div>
+<div id="drop" hidden><div>Drop PDF to open</div></div>
+<div id="busy" hidden></div><div id="toast" hidden></div>
+<div id="modal" hidden></div>
+<script data-cfasync="false" defer src="vendor/pdf.min.js"></script><script data-cfasync="false" defer src="vendor/pdf.worker.js"></script><script data-cfasync="false" defer src="vendor/pdf-lib.min.js"></script>
+<script data-cfasync="false" defer src="js/editor/core.js"></script><script data-cfasync="false" defer src="js/editor/view.js"></script><script data-cfasync="false" defer src="js/editor/ann.js"></script><script data-cfasync="false" defer src="js/editor/side.js"></script><script data-cfasync="false" defer src="js/editor/export.js"></script><script data-cfasync="false" defer src="js/editor/ui.js"></script>
+<script data-cfasync="false" defer src="js/consent.js"></script>
+</body>
+</html>

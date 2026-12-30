@@ -1,0 +1,26 @@
+/* White-theme finish: soft layered shadows, smooth motion */
+:root{--bg:#f6f8fd;--card:rgba(255,255,255,.92);--bd:rgba(20,30,60,.07);
+ --sh1:0 1px 1px rgba(16,24,60,.04),0 2px 4px rgba(16,24,60,.04),0 8px 16px rgba(16,24,60,.05),0 16px 32px rgba(16,24,60,.05);
+ --sh2:0 2px 2px rgba(16,24,60,.05),0 6px 10px rgba(16,24,60,.06),0 16px 28px rgba(42,80,200,.10),0 32px 56px rgba(42,80,200,.12)}
+body{background:transparent}
+.card{box-shadow:var(--sh1);animation:rise .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+#view>*{animation:fade .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.grid .tile{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.grid .tile:nth-child(1){animation-delay:.02s}.grid .tile:nth-child(2){animation-delay:.05s}.grid .tile:nth-child(3){animation-delay:.08s}.grid .tile:nth-child(4){animation-delay:.11s}.grid .tile:nth-child(5){animation-delay:.14s}.grid .tile:nth-child(6){animation-delay:.17s}.grid .tile:nth-child(7){animation-delay:.2s}.grid .tile:nth-child(8){animation-delay:.23s}.grid .tile:nth-child(n+9){animation-delay:.26s}
+.tile{background:#fff}.tile:hover{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-6px)}
+#nav{background:rgba(255,255,255,.88);box-shadow:var(--sh2)}
+.pri{box-shadow:0 6px 18px rgba(42,109,244,.35)}.pri:hover{box-shadow:0 10px 26px rgba(42,109,244,.45)}
+.sel{height:42px;border-radius:12px;border:1px solid var(--bd);background:#fff;color:var(--tx);padding:0 12px;font:inherit;max-width:100%}
+.btn.cam{cursor:pointer}
+.soonlist small{opacity:.8}
+.glow{opacity:.7}
+html{scroll-behavior:smooth}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--ac) 45%,transparent);outline-offset:2px}
+@media(max-width:820px){#nav{gap:6px;padding:6px 8px 6px 12px}#nav .logo span{display:none}.bar{width:calc(100vw - 20px)}.bar .info{display:none}.bar button{flex:1}}
+.bar.card{animation:none}
+.bar{animation:barin .5s cubic-bezier(.2,.8,.2,1) both!important}
+@keyframes barin{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%)}}
+.fi .meta b{white-space:normal;word-break:break-word}
+#steps .fi .meta{min-width:60%}

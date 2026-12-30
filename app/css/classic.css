@@ -1,0 +1,64 @@
+/* PDF_Knight: classic white / black / red. Paper, ink and a single crimson accent. */
+:root{--bg:#fbf8f3;--card:#fff;--card2:#fff;--tx:#141414;--mu:#6a645d;--bd:#d9d2c7;--ac:#b3121b;--vi:#111;--ok:#2e7d4f;--bad:#b3121b;--dot:20,20,20;--r:3px;
+ --sh1:0 1px 0 rgba(0,0,0,.04),0 3px 8px rgba(0,0,0,.07),0 12px 26px rgba(0,0,0,.07);
+ --sh2:0 2px 0 rgba(0,0,0,.05),0 8px 16px rgba(0,0,0,.12),0 22px 44px rgba(0,0,0,.14);
+ --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif}
+html{background:var(--bg)}
+body{font-family:var(--serif);font-size:17px;background:transparent;color:var(--tx)}
+h1,h2,h3,.disp,.tile b,#dz b,.stats b{font-family:var(--serif);letter-spacing:0;font-weight:700}
+.glow,#vig{display:none}
+.card{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh1),inset 0 0 0 5px #fff,inset 0 0 0 6px #ece6dc}
+.card.lift:hover,.tile:hover{box-shadow:var(--sh2)}
+/* buttons */
+button,.btn,.sel,select,input[type=text],input[type=number],input[type=password],input[type=search],#q{font-family:var(--serif);border-radius:2px}
+button,.btn{background:#fff;border:1px solid #141414;color:#141414;letter-spacing:.02em}
+button:hover,.btn:hover{background:#141414;color:#fff;transform:translateY(-1px);box-shadow:3px 3px 0 var(--ac)}
+.pri{background:#141414;color:#fff;border-color:#141414;box-shadow:3px 3px 0 var(--ac)}
+.pri:hover{background:var(--ac);border-color:var(--ac);box-shadow:3px 3px 0 #141414}
+.pri.pulse{animation:none}
+.chip{border-radius:2px;text-transform:uppercase;font-size:.72rem;letter-spacing:.12em}
+.chip.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.fi button,.bar button,#nav button{border-radius:2px}
+/* nav */
+#nav{border-radius:3px;background:#fff;border:1px solid #141414;box-shadow:0 4px 0 var(--ac),var(--sh1);padding:8px 12px}
+#nav .logo{font-family:var(--serif);font-size:1.25rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+#nav .logo img{height:34px;width:auto;display:block}
+#nav .logo .mark{font-style:normal;font-size:1.9rem;line-height:1;color:var(--ac)}
+#nav .logo i:not(.mark){display:none}
+#q{border:1px solid var(--bd);background:#fdfcf9}
+/* hero */
+.hero{background:#fff;border-top:4px solid #141414}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;font-weight:700}
+.grad{background:none;-webkit-background-clip:initial;background-clip:initial;color:var(--ac);font-style:italic}
+.hero p{color:var(--mu)}
+.badge{background:transparent;color:var(--ac);border:1px solid var(--ac);border-radius:2px;letter-spacing:.1em;text-transform:uppercase;font-size:.7rem}
+.sec h2,.card>h2{border-bottom:1px solid #141414;padding-bottom:8px}
+.sec h2:after{content:"";display:block;width:60px;height:3px;background:var(--ac);margin-top:8px;position:absolute}
+/* tiles */
+.tile{background:#fff;border:1px solid var(--bd);border-radius:2px;box-shadow:var(--sh1);border-top:3px solid #141414}
+.tile:hover{border-top-color:var(--ac)}
+.tile .ico{border-radius:2px;background:transparent;border:1px solid currentColor}
+.tile:before{display:none}
+.tag{border-radius:2px;text-transform:uppercase;letter-spacing:.08em;font-size:.62rem;background:#141414;color:#fff;border:0}
+/* tool page */
+#dz{border:2px dashed #141414;border-radius:2px;background:#fdfcf9}
+#dz:hover,#dz.over{border-color:var(--ac);background:#fff6f6;transform:none}
+.fi{border-radius:2px;border-left:3px solid var(--ac)}
+.fi canvas,.fi img{border-radius:0;transform:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.th .ico,.th>span{border-radius:2px!important}
+.prog,.prog i{border-radius:0}.prog i{background:var(--ac)}
+.stats div{border-radius:2px}
+.soonlist span{border-radius:2px;border-style:dashed}
+.err{color:var(--ac)}
+.ov{background:rgba(20,20,20,.45)}
+.pages-anim i{border-radius:1px;border-color:#141414}.pages-anim i:nth-child(2){border-color:var(--ac)}.pages-anim i:nth-child(3){border-color:#141414}
+.check circle,.check path{stroke:var(--ac)}
+footer.card{letter-spacing:.14em;text-transform:uppercase;font-size:.75rem}
+:focus-visible{outline:3px solid rgba(179,18,27,.4)}
+html[data-theme=dark]{--bg:#121110;--card:#1b1a18;--card2:#1b1a18;--tx:#f3eee6;--mu:#a69f94;--bd:#3a3732;--dot:240,235,225}
+html[data-theme=dark] .card,html[data-theme=dark] #nav,html[data-theme=dark] .tile,html[data-theme=dark] .hero{background:#1b1a18;box-shadow:var(--sh1)}
+html[data-theme=dark] button,html[data-theme=dark] .btn{background:#1b1a18;color:#f3eee6;border-color:#f3eee6}
+html[data-theme=dark] .pri{background:var(--ac);border-color:var(--ac)}
+#nav .logo i.mark{background:none;width:auto;height:auto;border-radius:0;position:static}
+#nav .logo i.mark:after{display:none}
+.th>span.ico{background:transparent!important;border:1px solid currentColor}

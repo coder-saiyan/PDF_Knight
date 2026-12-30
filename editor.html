@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PDF Editor - Edit, Annotate and Sign PDFs | PDF_Knight</title>
 <meta name="theme-color" content="#b3121b">
-<link rel="icon" href="assets/logo/favicon.png"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/editor.css"><link rel="stylesheet" href="css/consent.css">
+<link rel="icon" href="app/assets/logo/favicon.png"><link rel="icon" href="app/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app/css/editor.css"><link rel="stylesheet" href="app/css/consent.css">
 <!--seo:start--><link rel="canonical" href="https://YOUR-DOMAIN.com/edit-pdf/"><meta name="description" content="Full PDF editor that runs in your browser: add text, draw, highlight, sign, organize pages. Your files stay on your device."><!--seo:end--></head>
 <body>
 <header id="top">
- <a class="brand" href="index.html" title="Back to PDF_Knight"><img id="logoImg" alt="" src="assets/logo/logo.png" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='assets/logo/logo.svg'}else{this.replaceWith(Object.assign(document.createElement('i'),{className:'mark',textContent:'\u265E'}))}"><span>PDF_KNIGHT</span></a>
+ <a class="brand" href="index.html" title="Back to PDF_Knight"><img id="logoImg" alt="" src="app/assets/logo/logo.png" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='app/assets/logo/logo.svg'}else{this.replaceWith(Object.assign(document.createElement('i'),{className:'mark',textContent:'\u265E'}))}"><span>PDF_KNIGHT</span></a>
  <input id="fname" type="text" value="" placeholder="Untitled" spellcheck="false" aria-label="File name">
  <div class="grp" id="fileGrp">
   <label class="btn" for="fOpen" title="Open a PDF (Ctrl+O)"><span data-ic="open"></span><b>Open</b><input id="fOpen" class="vh" type="file" accept=".pdf,application/pdf"></label>
@@ -49,8 +49,8 @@
 <div id="drop" hidden><div>Drop PDF to open</div></div>
 <div id="busy" hidden></div><div id="toast" hidden></div>
 <div id="modal" hidden></div>
-<script data-cfasync="false" defer src="vendor/pdf.min.js"></script><script data-cfasync="false" defer src="vendor/pdf.worker.js"></script><script data-cfasync="false" defer src="vendor/pdf-lib.min.js"></script>
-<script data-cfasync="false" defer src="js/editor/core.js"></script><script data-cfasync="false" defer src="js/editor/view.js"></script><script data-cfasync="false" defer src="js/editor/ann.js"></script><script data-cfasync="false" defer src="js/editor/side.js"></script><script data-cfasync="false" defer src="js/editor/export.js"></script><script data-cfasync="false" defer src="js/editor/ui.js"></script>
-<script data-cfasync="false" defer src="js/consent.js"></script>
+<script data-cfasync="false" defer src="app/vendor/pdf.min.js"></script><script data-cfasync="false" defer src="app/vendor/pdf.worker.js"></script><script data-cfasync="false" defer src="app/vendor/pdf-lib.min.js"></script>
+<script data-cfasync="false" defer src="app/js/editor/core.js"></script><script data-cfasync="false" defer src="app/js/editor/view.js"></script><script data-cfasync="false" defer src="app/js/editor/ann.js"></script><script data-cfasync="false" defer src="app/js/editor/side.js"></script><script data-cfasync="false" defer src="app/js/editor/export.js"></script><script data-cfasync="false" defer src="app/js/editor/ui.js"></script>
+<script data-cfasync="false" defer src="app/js/consent.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 User-agent: *
 Allow: /
-Disallow: /vendor/
-Disallow: /seo/
+Disallow: /app/vendor/
+Disallow: /app/seo/
 
 Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
